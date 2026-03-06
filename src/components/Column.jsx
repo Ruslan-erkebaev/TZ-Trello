@@ -70,7 +70,6 @@ export const Column = ({ list, onCardClick }) => {
     }
   };
 
-  // индекс текущего списка и id следующего списка для перемещения
   const currentIndex = lists.findIndex((l) => l.id === list.id);
   const nextListId =
     currentIndex < lists.length - 1 ? lists[currentIndex + 1].id : null;
